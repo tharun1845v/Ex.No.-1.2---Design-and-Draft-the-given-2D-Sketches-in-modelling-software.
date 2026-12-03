@@ -81,9 +81,18 @@
 
 25.Then, open the From Design model, save the file, select the Manual option, and click OK to open the drawing in ISO standard mode.
 
+<img width="332" height="373" alt="image" src="https://github.com/user-attachments/assets/f5c493fd-a80f-4dd9-9fbc-e4941078dd9a" />
+
 26.After opening the drawing in ISO Standard mode, change the scale ratio to 1:0.9. Then, use the Dimension tool to add all the required dimensions according to the uploaded sketch.
+
+<img width="250" height="342" alt="image" src="https://github.com/user-attachments/assets/79a6c200-c23d-45e1-b1de-19f1351d5517" />
+
+ ## SKETCHES
+ <img width="652" height="545" alt="image" src="https://github.com/user-attachments/assets/f3d6947c-a6ed-4c55-8318-2f2d1e90b2c4" />
+
  ## OUTPUT
- 
+ <img width="912" height="637" alt="Screenshot 2026-10-08 184428" src="https://github.com/user-attachments/assets/35237fe8-9782-4a4c-9f66-7adfce3e0957" />
+
  
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
